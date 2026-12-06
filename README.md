@@ -4,9 +4,9 @@
 
 I'm an AI Engineer with 8+ years of experience in automation and software development, specializing in enterprise automation and intelligent process solutions. My experience with UiPath, Python, SQL, and API integrations has given me a strong foundation in building scalable business solutions. I'm currently focused on AI Engineering, Agentic AI, LLM applications, RAG systems, and multi-agent architectures. I enjoy exploring emerging technologies and building practical AI solutions that solve real-world business problems.
 
-- 📫 **How to reach me**: [Your Email](mailto:your-email@example.com)
-- 💼 **LinkedIn**: [Sushant Kamble](https://www.linkedin.com/in/your-linkedin/)
-- 🌐 **GitHub**: [Sushant Kamble](https://github.com/your-github-username)
+- 📫 **How to reach me**: [Your Email](mailto:svk6198.sk@gmail.com)
+- 💼 **LinkedIn**: [Sushant Kamble](https://www.linkedin.com/in/sushant-kamble-a90618121/)
+- 🌐 **GitHub**: [Sushant Kamble](https://github.com/Sushant6198)
 
 ---
 
